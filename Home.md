@@ -18,7 +18,7 @@ With the help of some data and some science I propose a recommendation system fo
 
 ### Analysis Method
 
-Gather Yelp/Zomato Restaurant Dataset and explore the data to look for some popular options, look at area specific average ratings, get an understanding at the most popular food location in the area. Build some plots to better look at trends, top listings etc. Build a basic recommendation system based on data science techniques by taking into consideration restaurant names, rating, cost etc. 
+Gather Zomato Restaurant Dataset and explore the data to look for some popular options, look at area specific average ratings, get an understanding at the most popular food location in the area. Build some plots to better look at trends, top listings etc. Build a basic recommendation system based on data science techniques by taking into consideration restaurant names, rating, cost etc. 
 
 ### Metrics
 
